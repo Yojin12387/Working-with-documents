@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|c:\\users\\timur biktasev\\desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D94B5C3-D9C7-4D75-9670-47E1F74AC680}|da\\da.csproj|solutionrelative:da\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|da||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form1.cs",
+              "RelativeDocumentMoniker": "da\\Form1.cs",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form1.cs",
+              "RelativeToolTip": "da\\Form1.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T07:53:31.79Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form1.cs",
+              "RelativeDocumentMoniker": "da\\Form1.cs",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "da\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T07:52:17.513Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form6.cs",
+              "RelativeDocumentMoniker": "da\\Form6.cs",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form6.cs",
+              "RelativeToolTip": "da\\Form6.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAnwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T07:26:50.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form6.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form6.cs",
+              "RelativeDocumentMoniker": "da\\Form6.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form6.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form6.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T07:26:05.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "da",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\da.csproj",
+              "RelativeDocumentMoniker": "da\\da.csproj",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\da.csproj",
+              "RelativeToolTip": "da\\da.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-10T12:29:37.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "da\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "da\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T12:27:12.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form4.cs",
+              "RelativeDocumentMoniker": "da\\Form4.cs",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form4.cs",
+              "RelativeToolTip": "da\\Form4.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAnwMEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T19:55:00.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form2.cs",
+              "RelativeDocumentMoniker": "da\\Form2.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:02:47.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form4.cs",
+              "RelativeDocumentMoniker": "da\\Form4.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:03:24.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form3.cs",
+              "RelativeDocumentMoniker": "da\\Form3.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Admin\\Desktop\\timura, ne trogti\\da\\da\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:03:11.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form3.cs",
+              "RelativeDocumentMoniker": "da\\Form3.cs",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form3.cs",
+              "RelativeToolTip": "da\\Form3.cs",
+              "ViewState": "AgIAAO0BAAAAAAAAAIAwwP0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T17:26:22.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form2.cs",
+              "RelativeDocumentMoniker": "da\\Form2.cs",
+              "ToolTip": "C:\\Users\\timur biktasev\\Desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\timura, ne trogti\\da\\da\\Form2.cs",
+              "RelativeToolTip": "da\\Form2.cs",
+              "ViewState": "AgIAAG8BAAAAAAAAAAAewIABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T08:09:31.02Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

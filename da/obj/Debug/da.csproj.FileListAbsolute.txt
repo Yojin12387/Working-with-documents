@@ -1,0 +1,88 @@
+C:\Users\Admin\source\repos\da\da\bin\Debug\da.exe.config
+C:\Users\Admin\source\repos\da\da\bin\Debug\da.exe
+C:\Users\Admin\source\repos\da\da\bin\Debug\da.pdb
+C:\Users\Admin\source\repos\da\da\obj\Debug\da.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\da\da\obj\Debug\da.Form1.resources
+C:\Users\Admin\source\repos\da\da\obj\Debug\da.Properties.Resources.resources
+C:\Users\Admin\source\repos\da\da\obj\Debug\da.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\da\da\obj\Debug\da.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\da\da\obj\Debug\da.exe
+C:\Users\Admin\source\repos\da\da\obj\Debug\da.pdb
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\Debug\da.exe.config
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\Debug\da.exe
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\Debug\da.pdb
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form1.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form2.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form3.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form4.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.Properties.Resources.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.exe
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.pdb
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\bin\Debug\da.exe.config
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\bin\Debug\da.exe
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\bin\Debug\da.pdb
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.AssemblyReference.cache
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form1.resources
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form2.resources
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form3.resources
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form4.resources
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.Properties.Resources.resources
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.GenerateResource.cache
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.CoreCompileInputs.cache
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.exe
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.pdb
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\Debug\BD.accdb
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\bin\Debug\BD.accdb
+C:\Users\user\Desktop\timura, ne trogti\da\da\bin\Debug\BD.accdb
+C:\Users\user\Desktop\timura, ne trogti\da\da\bin\Debug\da.exe.config
+C:\Users\user\Desktop\timura, ne trogti\da\da\bin\Debug\da.exe
+C:\Users\user\Desktop\timura, ne trogti\da\da\bin\Debug\da.pdb
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form1.resources
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form2.resources
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form3.resources
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form4.resources
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.Properties.Resources.resources
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.GenerateResource.cache
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.exe
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.pdb
+C:\Users\user\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form5.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form5.resources
+C:\Users\timur biktasev\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form5.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\Debug\da.Form6.resources
+E:\timura, ne trogti\da\da\bin\Debug\BD.accdb
+E:\timura, ne trogti\da\da\bin\Debug\da.exe.config
+E:\timura, ne trogti\da\da\bin\Debug\da.exe
+E:\timura, ne trogti\da\da\bin\Debug\da.pdb
+E:\timura, ne trogti\da\da\obj\Debug\da.csproj.AssemblyReference.cache
+E:\timura, ne trogti\da\da\obj\Debug\da.Form1.resources
+E:\timura, ne trogti\da\da\obj\Debug\da.Form2.resources
+E:\timura, ne trogti\da\da\obj\Debug\da.Form3.resources
+E:\timura, ne trogti\da\da\obj\Debug\da.Form4.resources
+E:\timura, ne trogti\da\da\obj\Debug\da.Form5.resources
+E:\timura, ne trogti\da\da\obj\Debug\da.Form6.resources
+E:\timura, ne trogti\da\da\obj\Debug\da.Properties.Resources.resources
+E:\timura, ne trogti\da\da\obj\Debug\da.csproj.GenerateResource.cache
+E:\timura, ne trogti\da\da\obj\Debug\da.csproj.CoreCompileInputs.cache
+E:\timura, ne trogti\da\da\obj\Debug\da.exe
+E:\timura, ne trogti\da\da\obj\Debug\da.pdb
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\bin\Debug\BD.accdb
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\bin\Debug\da.exe.config
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\bin\Debug\da.exe
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\bin\Debug\da.pdb
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.csproj.AssemblyReference.cache
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.Form1.resources
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.Form2.resources
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.Form3.resources
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.Form4.resources
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.Form5.resources
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.Form6.resources
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.Properties.Resources.resources
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.csproj.GenerateResource.cache
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.csproj.CoreCompileInputs.cache
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.exe
+C:\Users\timur biktasev\Desktop\проекты\timura, ne trogti\da\da\obj\Debug\da.pdb

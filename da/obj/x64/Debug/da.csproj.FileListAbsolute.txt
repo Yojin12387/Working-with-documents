@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\x64\Debug\BD.accdb
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\x64\Debug\da.exe.config
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\x64\Debug\da.exe
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\bin\x64\Debug\da.pdb
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.Form1.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.Form2.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.Form3.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.Form4.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.Properties.Resources.resources
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.exe
+C:\Users\Admin\Desktop\timura, ne trogti\da\da\obj\x64\Debug\da.pdb
